@@ -11,11 +11,15 @@ garanties et justificatifs.
   reliées aux pages françaises par un lien en tête de page
 - `garantia/` — politique de confidentialité et assistance de Garantia en
   français (`index.html`, `assistance/`) et en anglais (`en/`)
+- `lingo-quiz-arena/` — politique de confidentialité et assistance de Lingo Quiz
+  Arena, même organisation que `garantia/`. Source : `store/politique-confidentialite.md`
+  et `store/support.md` du projet LingoQuizArena
 
 Ce dépôt ne contient **que** ces pages. Le code de l'application reste privé.
 
 Les pages Garantia sont publiées aux URL `/garantia/`, `/garantia/assistance/`,
-`/garantia/en/` et `/garantia/en/support/` sur GitHub Pages.
+`/garantia/en/` et `/garantia/en/support/` sur GitHub Pages. Celles de Lingo Quiz
+Arena suivent le même schéma sous `/lingo-quiz-arena/`.
 
 ## Publication
 
