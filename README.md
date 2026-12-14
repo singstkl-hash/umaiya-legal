@@ -14,6 +14,9 @@ garanties et justificatifs.
 - `lingo-quiz-arena/` — politique de confidentialité et assistance de Lingo Quiz
   Arena, même organisation que `garantia/`. Source : `store/politique-confidentialite.md`
   et `store/support.md` du projet LingoQuizArena
+- `memoryviva/` — confidentialité, assistance (`assistance/`) et conditions
+  (`conditions/`) de MemoryViva, et les trois mêmes pages en anglais (`en/`,
+  `en/support/`, `en/terms/`)
 
 Ce dépôt ne contient **que** ces pages. Le code de l'application reste privé.
 
